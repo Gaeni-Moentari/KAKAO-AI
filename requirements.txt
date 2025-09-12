@@ -1,63 +1,9 @@
-# Core ML/AI frameworks
-openai==1.54.4
-langchain==0.3.7
-langchain-community==0.3.7
-langchain-openai==0.2.9
-langchain-chroma==0.1.4
-langchain-cohere==0.3.1
-llama-index==0.12.1
-cohere==5.11.4
-transformers==4.46.3
-
-# CrewAI framework
-crewai==0.83.0
-crewai-tools==0.14.0
-
-# Vector databases
-chromadb==0.5.20
-lancedb==0.16.0
-qdrant-client==1.12.1
-
-# Memory and caching
-mem0ai==0.1.29
-gptcache==0.1.44
-
-# Web frameworks
-fastapi==0.115.5
-streamlit==1.40.1
-flask==3.1.0
-
-# Data processing
-pandas==2.2.3
-numpy==1.26.4
-beautifulsoup4==4.12.3
-openpyxl==3.1.5
-pypdf==5.1.0
-pdfplumber==0.11.4
-
-# Authentication & Security
-auth0-python==4.7.2
-bcrypt==4.2.0
-
-# Cloud services
-google-cloud-aiplatform==1.72.0
-google-cloud-storage==2.18.2
-
-# Observability & Monitoring
-sentry-sdk==2.19.0
-langtrace-python-sdk==3.3.2
-
-# Development tools
-python-dotenv==1.0.1
-pydantic==2.9.2
-pydantic-settings==2.6.1
-requests==2.32.3
-
-# Testing
-pytest==8.3.3
-
-# Automation
-selenium==4.26.1
-
-# Environment management
-uv==0.5.2
+crewai==0.186.1
+langchain==0.3.27
+langchain_chroma==0.2.6
+langchain_community==0.3.29
+langchain_openai==0.3.33
+llama_index==0.14.0
+openai==1.107.1
+python-dotenv==1.1.1
+streamlit==1.37.1
