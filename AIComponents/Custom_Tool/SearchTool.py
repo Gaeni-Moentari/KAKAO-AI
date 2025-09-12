@@ -5,7 +5,7 @@ import os
 
 load_dotenv()
 
-os.environ['TAVILY_API_KEY']=os.getenv('tavilyapi_key')
+os.environ["TAVILY_API_KEY"]=os.getenv("TAVILY_API_KEY")
 
 class search(BaseTool):
     name: str = "TavilySearch"

@@ -13,7 +13,7 @@ openaigpt4 = ChatOpenAI(model='gpt-4o',
                         temperature=0.2, 
                         api_key=os.getenv('OPENAI_API_KEY'))
 
-os.environ['TAVILY_API_KEY']=os.getenv('tavilyapi_key')
+os.environ["TAVILY_API_KEY"]=os.getenv("TAVILY_API_KEY")
 
 SearchTools = search()
 RagTool = RAGTool()
