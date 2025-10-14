@@ -4,6 +4,7 @@ langchain_chroma==0.2.6
 langchain_community==0.3.29
 langchain_openai==0.3.33
 llama_index==0.14.0
+llama-index-multi-modal-llms-openai
 openai==1.107.1
 python-dotenv==1.1.1
 streamlit==1.37.1
